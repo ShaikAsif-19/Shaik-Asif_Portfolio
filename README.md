@@ -11,8 +11,8 @@ Currently completing a professional Data Analytics course, I specialize in trans
 - Python  
 
 ## My Projects
-- [Zomato Analysis Project]()  
-- [HR Analytics Project]()  
+- [Zomato Analysis Project](https://github.com/ShaikAsif-19/Zomato-Analysis-Project)  
+- [HR Analytics Project](https://github.com/ShaikAsif-19/HR-Analytics-Project)  
 
 ## Currently Learning 
 - Python for data science  
