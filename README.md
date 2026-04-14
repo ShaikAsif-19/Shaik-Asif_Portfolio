@@ -11,8 +11,8 @@ Currently completing a professional Data Analytics course, I specialize in trans
 - Python  
 
 ## My Projects
-- [Adventure Works](https://github.com/ShaikJaveed4123/AdventureWorks_Project)  
-- [Crowdfunding](https://github.com/ShaikJaveed4123/Crowdfunding_Project)  
+- [Zomato Analysis Project]()  
+- [HR Analytics Project]()  
 
 ## Currently Learning 
 - Python for data science  
