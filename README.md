@@ -18,4 +18,4 @@ Currently completing a professional Data Analytics course, I specialize in trans
 - Python for data science  
 
 ## Let's connect!
-[LinkedIn](www.linkedin.com/in/asifshaik1909)
+www.linkedin.com/in/asifshaik1909
